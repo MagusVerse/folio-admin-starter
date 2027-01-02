@@ -18,7 +18,7 @@
 'use strict';
 // This bundle's own name (its release number and commit), for the one cache it writes - Cache Storage is shared by every
 // worker of the origin, so a worker installing writes only under its own name, and the one serving reads only its own.
-const BUNDLE_ID = "1-227134c545d6";
+const BUNDLE_ID = "2-63ac055d2553";
 // check.js under this bundle's own name (FOLIO-17.40am, the owner 2026-12-14): staging's test 7 (2026-12-13) found a new
 // bundle's worker running the last bundle's check.js out of the browser's 10-minute cache. A name of its own per bundle
 // is never in that cache; the page also registers with updateViaCache "none" (starter.js). GitHub Pages ignores the query.
